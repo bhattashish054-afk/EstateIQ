@@ -1,7 +1,8 @@
 # EstateIQ — House Price Prediction
 
-EstateIQ is a Streamlit-based real estate analytics and house-price prediction demo using the Ames Housing dataset.
+🚀 **Live App:** [Open EstateIQ](https://estateiq-house-price-prediction.streamlit.app/)
 
+EstateIQ is a Streamlit-based real estate analytics and house-price prediction demo using the Ames Housing dataset.
 
 ## Features
 - Overview dashboard with dataset KPIs and charts
@@ -17,4 +18,3 @@ EstateIQ is a Streamlit-based real estate analytics and house-price prediction d
 
 ## Dataset
 This app expects the Ames Housing training dataset and a target column named `SalePrice`.
-
